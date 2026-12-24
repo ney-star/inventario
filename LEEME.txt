@@ -1,0 +1,24 @@
+INVENTARIO DE CAMISAS — APLICACIÓN WEB INSTALABLE
+
+Esta carpeta contiene una PWA (aplicación web instalable) preparada para Android.
+Incluye:
+- El inventario actual.
+- Iconos y nombre de aplicación.
+- Caché para abrir sin conexión después de la primera carga.
+- Guardado de cantidades en el almacenamiento local del origen instalado.
+- Exportar e importar copia JSON desde el panel.
+
+IMPORTANTE:
+Android solo permite instalar una PWA desde una dirección HTTPS (o localhost).
+No basta con abrir index.html desde Descargas. Primero hay que publicar TODOS los
+archivos de esta carpeta en un alojamiento HTTPS. Después:
+1. Abrir la dirección publicada en Chrome Android.
+2. Menú ⋮ > Instalar aplicación (o Añadir a pantalla principal).
+3. Abrir desde el icono instalado.
+
+Los datos quedan en el almacenamiento de esa instalación/origen. No borres los
+datos de la aplicación ni los datos del sitio en Chrome. Usa EXPORTAR COPIA
+periódicamente para tener un respaldo externo.
+
+Para migrar cantidades de otra versión: en la versión anterior pulsa EXPORTAR COPIA.
+Luego, en la app instalada, usa IMPORTAR COPIA y selecciona el archivo JSON.
